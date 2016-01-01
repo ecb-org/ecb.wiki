@@ -17,4 +17,13 @@ As an added bonus, ECB makes sure to keep these informational windows visible, e
 While ECB comes with a number of ready-made window layouts to choose from, the window layout is configurable to your desires.
 
 ### Links
+* [[News|News]]
 * [[Main|ECB-Wiki-Home]]
+* [[Overview|Overview]]
+* [[Installation|Installation]]
+* [[Documentation|Documentation]]
+* [[FAQ|FAQ]]
+* [[History|History]]
+* [[Downloads|Downloads]]
+* [[Screenshots|Screenshots]]
+* [[Links|Links]]
