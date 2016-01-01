@@ -10,7 +10,7 @@ This section describes the requirements of ECB. Just follow these steps and the 
 2. **Deprecated**: Install CEDET-suite: Get it from http://cedet.sourceforge.net, read the setup-instructions in http://cedet.sourceforge.net/setup.shtml and read also the shipped file INSTALL.
 **Please note**: ECB requires now a complete CEDET-installation! It will not longer work with outdated separate packages semantic 1.4.X, eieio 0.X and speedbar 0.X!
 3. Only for XEmacs-users: If you use XEmacs you must have installed the package c-support (contains hideshow.el). If you want to read the online-help of ECB in HTML-format you must have the library browse-url (part of the mail-lib XEmacs package) installed; this package is also needed for submitting problem-reports to the ECB-maintainers!
-4. Optional for Java-coding: If Java code is edited the ECB works best when the JDEE package ( http://jdee.sourceforge.net) is installed.
+4. Optional for Java-coding: If Java code is edited the ECB works best when the JDEE package (http://jdee.sourceforge.net) is installed.
 
 Do not install ECB before you have successfully installed the requirements!
 
