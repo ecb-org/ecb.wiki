@@ -18,11 +18,13 @@ As an added bonus, ECB makes sure to keep these informational windows visible, e
 
 While ECB comes with a number of ready-made window layouts to choose from, the window layout is configurable to your desires.
 
-**Please note:** Experienced ECB users find a complete alphabetical list of all commands and user-options in [[Interactive ECB commands|Interactive-ECB-commands]] and [[Customizable options|Customizable-options]].
+**NOTE:** Experienced ECB users find a complete alphabetical list of all commands and user-options in [[Interactive ECB commands|Interactive-ECB-commands]] and [[Customizable options|Customizable-options]].
 
 The latest version of ECB can always be found at ECB-Home Github page (<http://ecb-home.github.io/ecb/>).
 
-To send bug reports, or participate in discussions about ECB, use the [Issues](https://github.com/ecb-home/ecb/issues) mechanism for the ECB Github project.  The mailing list ecb-list@lists.sourceforge.net via http://lists.sourceforge.net/lists/listinfo/ecb-list is now deprecated.
+To send bug reports, or participate in discussions about ECB, use the [Issues](https://github.com/ecb-home/ecb/issues) mechanism for the ECB Github project.  
+
+**NOTE:** The mailing list ecb-list@lists.sourceforge.net via http://lists.sourceforge.net/lists/listinfo/ecb-list is now **deprecated**.
 
 * [[Install and first steps|Install-and-first-steps]]: Installing ECB and first steps
 * [[Overview|Overview]]: Compact introducing of basic concepts
