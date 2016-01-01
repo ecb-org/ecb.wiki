@@ -7,7 +7,7 @@ ECB offers some basic ECB-windows to browse your sources:
 * ECB-Methods for browsing the contents of a source
 * ECB-History for a history for open or recently opened files
 
-See [[Basic ECB-windows!Basic-ECB-windows]] for a detailed description what these basic [[ECB-windows|ECB-windows]] offer. See ECB-windows for a general introduction in the ECB-window-concept of ECB.
+See [[Basic ECB-windows|Basic-ECB-windows]] for a detailed description what these basic [[ECB-windows|ECB-windows]] offer. See ECB-windows for a general introduction in the ECB-window-concept of ECB.
 
 In addition ECB offers some add-on ECB-window for special purposes:
 
