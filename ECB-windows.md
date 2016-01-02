@@ -18,3 +18,10 @@ In the following subsections these basic ECB-windows of ECB will be explained in
 * [[ECB Sources-window]]: Contents of the ECB Sources-window
 * [[ECB Methods-window]]: Contents of the ECB Methods-window
 * [[ECB History-window]]: Contents of the ECB History-window
+
+## Add-On ECB-Windows of ECB
+
+This section gives detailed information about available add-on ECB-Windows.
+
+* [[Semantic analyser]]: Analyses and displays semantic context
+* Symboldefinition: Displays definition of current symbol (n/a)
