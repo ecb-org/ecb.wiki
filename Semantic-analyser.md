@@ -65,4 +65,4 @@ Footnotes
 ---
 [1] Note that ECB uses analyser (with s) whereas semantic uses analyzer (with z).
 
-[2] see Basic ECB-windows and the options ecb-basic-buffer-sync and ecb-basic-buffer-sync-delay.
+[2] see [[Basic ECB-windows]] and the options `eco-basic-buffer-sync` and `ecb-basic-buffer-sync-delay`.
