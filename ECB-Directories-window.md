@@ -16,10 +16,10 @@ When a sources ECB-window is contained in the current layout then per default on
 
 When source-files-nodes are displayed in the directories-buffer (see `ecb-show-sources-in-directories-buffer`) then for these nodes all descriptions of section [[ECB Sources-window]] are valid.
 
-**** Activating/Displaying the Directories ECB-Window
+#### Activating/Displaying the Directories ECB-Window
 
 Either use one of the predefined layouts which contain the directories ECB-window (see [[Changing the ECB-layout]]) (e.g. via `C-c . l c`) or create a new ecb-layout via the command `eco-create-new-layout` and add a buffer of type “directories” into this new layout (see [[Creating a new ECB-layout]]).
 
-**** Customizing the Directories ECB-Window
+#### Customizing the Directories ECB-Window
 
 See [[ecb-directories]] for a list of all options currently available for customizing this ECB-windows to your needs.
